@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>D3 Giveaway Picker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css" />
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href=".">
+        <img src="https://d3communityofficial.github.io/logo.png" alt="D3" class="logo">
+        <span class="brand-title">D3 Giveaway Picker</span>
+      </a>
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Docs</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero">
+      <div class="hero-left">
+        <h1 class="hero-title">Pick winners with style</h1>
+        <p class="hero-sub">A small D3-based giveaway picker. Paste names, click Pick, and celebrate the winner.</p>
+      </div>
+      <div class="hero-right">
+        <img src="https://d3communityofficial.github.io/hero/D3%20robot%20flying.png" alt="hero" />
+      </div>
+    </section>
+
+    <section class="app-card">
+      <label for="namesInput">Names (one per line)</label>
+      <textarea id="namesInput" rows="6" placeholder="Alice\nBob\nCharlie"></textarea>
+
+      <div class="controls">
+        <button id="loadBtn">Load Names</button>
+        <button id="pickBtn">Pick</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+      <div id="list" class="list"></div>
+      <div id="result" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">Built with ❤️ • Design inspired by D3 Community</div>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
