@@ -1,6 +1,7 @@
 # Reusable Prompt Templates for D3 Giveaway Picker
 
-Below are short, reusable prompt templates you can paste to an LLM (or reuse yourself) to: add features, modify behavior, or produce documentation for the giveaway picker app.
+Below are short, reusable prompt templates you can paste to an LLM (or reuse yourself) to: add feature
+s, modify behavior, or produce documentation for the giveaway picker app.
 
 ---
 
